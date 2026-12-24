@@ -1,6 +1,12 @@
 title: The Higher Algebraic Geometry Times
-description: Notes on algebra and geometry, with examples you can draw.
-author: Igor Alexandre
+description: My personal webpage where I publish notes on algebra and geometry, with various concrete examples, Mostly for my own sake
+author: 
+  name: Igor Alexandre
+  bio: Pure Mathematics, Computer Science and Logic
+  location: Stockholm, Sweden. Center of the North
+  profile: https://math.stackexchange.com/users/alexandre-santoro-caetano
+  github: IgorAlexandreCaetano
+
 lang: en
 theme: minima
 plugins:
