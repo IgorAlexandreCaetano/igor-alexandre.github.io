@@ -5,7 +5,7 @@ layout: default
   <header>
     <a href="{{ '/' | relative_url }}#notes"><span aria-hidden="true">←</span> All notes</a>
     <h1>{{ page.title | escape }}</h1>
-    <p>{{ site.author.name | default: site.author | escape }} <span aria-hidden="true">·</span>
+    <p>{{ site.author | escape }} <span aria-hidden="true">·</span>
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>
     </p>
   </header>
