@@ -242,6 +242,8 @@ aside a { font: 500 1.55rem/1.4 var(--serif); }
 }
 
 /* Athena-inspired portrait pair, confined to the About page. */
-.about-portraits { display: flex; flex-wrap: wrap; gap: 1.25rem; align-items: flex-start; }
+.about-portraits { display: flex; flex-wrap: wrap; gap: 1.25rem; align-items: flex-start; justify-content: space-between; }
+/* Keep Athena at the far right of the About content area. */
+.about-portraits > figure:last-child { margin-left: auto; }
 .about-portraits img { display: block; width: 160px; height: 160px; object-fit: cover; border-radius: 4px; }
 .about-portraits figcaption { max-width: 160px; font-size: .85rem; }
