@@ -6,7 +6,7 @@
     <header class="frame bar">
       <a class="byline" href="{{ '/' | relative_url }}">
         <img src="{{ '/assets/knot.svg' | relative_url }}" alt="" width="44" height="44">
-        {{ site.author | escape }}<span class="sr-only">, home</span>
+        {{ site.author.name | default: site.author | escape }}<span class="sr-only">, home</span>
       </a>
       <nav aria-label="Main">
         <a href="{{ '/' | relative_url }}#notes">Notes</a>
@@ -23,9 +23,24 @@
         </a>
       </nav>
     </header>
-    <main class="frame" id="main" tabindex="-1">
-      {{ content }}
-    </main>
+    <div class="frame academic-layout">
+      <aside class="academic-profile" aria-label="Author profile">
+        <img class="profile-photo" src="https://avatars.githubusercontent.com/u/204375697?v=4" alt="" width="160" height="160">
+        <h2>{{ site.author.name | escape }}</h2>
+        <p>{{ site.author.bio | escape }}</p>
+        <p class="profile-location">{{ site.author.location | escape }}</p>
+        <ul class="profile-links">
+          {% if about %}<li><a href="{{ about.url | relative_url }}">About me</a></li>{% endif %}
+          {% if site.author.github %}<li><a href="https://github.com/{{ site.author.github | escape }}">GitHub</a></li>{% endif %}
+          {% if site.author.profile %}<li><a href="{{ site.author.profile | escape }}">Math Stack Exchange</a></li>{% endif %}
+          {% if site.author.email %}<li><a href="mailto:{{ site.author.email | escape }}">Email</a></li>{% endif %}
+          {% if site.author.cv %}<li><a href="{{ site.author.cv | relative_url }}">CV</a></li>{% endif %}
+        </ul>
+      </aside>
+      <main id="main" tabindex="-1">
+        {{ content }}
+      </main>
+    </div>
     <footer class="frame">
       <a href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
       <a href="#top">Back to top <span aria-hidden="true">↑</span></a>

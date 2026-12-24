@@ -230,3 +230,53 @@ aside a { font: 500 1.55rem/1.4 var(--serif); }
   h1, h2, h3 { break-after: avoid; }
   figure, .equation, details { break-inside: avoid; }
 }
+
+/* Academic profile: shared by the homepage and individual notes. */
+.academic-layout {
+  display: grid;
+  grid-template-columns: 13.75rem minmax(0, 1fr);
+  gap: clamp(2rem, 4vw, 3rem);
+  align-items: start;
+}
+.academic-layout > main { min-width: 0; }
+.academic-profile {
+  position: sticky;
+  top: 2rem;
+  margin: 0;
+  padding: 2.5rem 1.25rem 1.5rem 0;
+  border-top: 0;
+  border-right: 1px solid var(--line);
+  font-size: .95rem;
+}
+.profile-photo {
+  display: block;
+  width: min(100%, 10rem);
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: .25rem;
+  margin-bottom: 1.25rem;
+}
+.academic-profile h2 { font-size: 1.8rem; margin-bottom: .65rem; }
+.academic-profile p { color: var(--muted); }
+.profile-location { margin-top: .75rem; }
+.profile-links { list-style: none; padding: 0; margin-top: 1.25rem; }
+.profile-links li + li { margin-top: .5rem; }
+.academic-profile .profile-links a { font: inherit; font-weight: 550; }
+.academic-layout .masthead h1 { font-size: clamp(2.4rem, 4.5vw, 3.8rem); }
+@media (max-width: 60rem) {
+  .academic-layout { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .academic-profile {
+    position: static;
+    padding: 1.5rem 0;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .profile-photo { width: 7rem; }
+  .profile-links { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
+  .profile-links li + li { margin: 0; }
+}
+@media print {
+  .academic-layout { display: block; }
+  .academic-profile { display: none; }
+}
