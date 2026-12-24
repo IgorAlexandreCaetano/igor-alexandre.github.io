@@ -1,3 +1,10 @@
 title: The Higher Algebraic Geometry Times
-description: My posts and notes
+description: Notes on algebra and geometry, with examples you can draw.
+author: Igor Alexandre
+lang: en
 theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+exclude:
+  - README.md

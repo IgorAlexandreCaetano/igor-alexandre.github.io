@@ -1,0 +1,25 @@
+---
+layout: default
+---
+<div class="masthead">
+  <div>
+    <h1>{{ site.title | escape | replace: ' Times', ' <em>Times</em>' }}</h1>
+    {{ content }}
+  </div>
+  <img src="{{ '/assets/torus.svg' | relative_url }}" alt="" width="440" height="320">
+</div>
+<section id="notes" aria-labelledby="latest">
+  <h2 id="latest">Latest notes</h2>
+  <ul role="list">
+    {% for post in site.posts %}
+      <li>
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %b %Y" }}</time>
+        <div>
+          <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+          <p>{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncatewords: 32 | escape_once }}</p>
+        </div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </li>
+    {% endfor %}
+  </ul>
+</section>

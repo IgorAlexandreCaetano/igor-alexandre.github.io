@@ -1,0 +1,22 @@
+---
+layout: default
+---
+<article class="note">
+  <header>
+    <a href="{{ '/' | relative_url }}#notes"><span aria-hidden="true">←</span> All notes</a>
+    <h1>{{ page.title | escape }}</h1>
+    <p>{{ site.author | escape }} <span aria-hidden="true">·</span>
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>
+    </p>
+  </header>
+  <div class="prose">
+    {{ content }}
+  </div>
+  {% assign related = page.next | default: page.previous %}
+  {% if related %}
+    <aside aria-label="Related reading">
+      <span>Another note</span>
+      <a href="{{ related.url | relative_url }}">{{ related.title | escape }} <span aria-hidden="true">→</span></a>
+    </aside>
+  {% endif %}
+</article>

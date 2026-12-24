@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="454" height="255" viewBox="0 0 454 255">
+  <defs>
+    <g id="grid" stroke="#b3c8bd" stroke-width="1" fill="none">
+      <path d="M0 0H66V66H0ZM0 33H66M33 0V66"/>
+    </g>
+    <g id="short">
+      <path d="M0 0H33M25-6L33 0L25 6"/>
+      <circle r="2.5" fill="currentColor"/>
+    </g>
+    <g id="long">
+      <path d="M0 0H66M58-6L66 0L58 6"/>
+      <circle r="2.5" fill="currentColor"/>
+    </g>
+  </defs>
+  <g fill="#172f2c" font-family="system-ui, sans-serif" font-size="21" text-anchor="middle">
+    <text x="69" y="24">Start</text>
+    <text x="227" y="24">Stretch</text>
+    <text x="385" y="24">Turn</text>
+    <text x="69" y="157">Start</text>
+    <text x="227" y="157">Turn</text>
+    <text x="385" y="157">Stretch</text>
+  </g>
+  <use href="#grid" x="36" y="42"/>
+  <use href="#grid" x="194" y="42"/>
+  <use href="#grid" x="352" y="42"/>
+  <use href="#grid" x="36" y="175"/>
+  <use href="#grid" x="194" y="175"/>
+  <use href="#grid" x="352" y="175"/>
+  <g fill="none" stroke="currentColor" color="#07574b" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <use href="#short" x="36" y="108"/>
+    <use href="#long" x="194" y="108"/>
+    <use href="#long" transform="translate(352 108) rotate(-90)" color="#a83c1a"/>
+    <use href="#short" x="36" y="241"/>
+    <use href="#short" transform="translate(194 241) rotate(-90)"/>
+    <use href="#short" transform="translate(352 241) rotate(-90)" color="#a83c1a"/>
+  </g>
+</svg>
