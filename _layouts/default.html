@@ -26,12 +26,12 @@
     <div class="frame academic-layout">
       <aside class="academic-profile" aria-label="Author profile">
         <img class="profile-photo" src="https://avatars.githubusercontent.com/u/204375697?v=4" alt="" width="160" height="160">
-        <h2>{{ site.author.name | escape }}</h2>
-        <p>{{ site.author.bio | escape }}</p>
+        <h2>{{ site.author.name | default: site.author | escape }}</h2>
+        <p>{{ site.author.bio | default: 'Pure Mathematics' | escape }}</p>
         <p class="profile-location">{{ site.author.location | escape }}</p>
         <ul class="profile-links">
           {% if about %}<li><a href="{{ about.url | relative_url }}">About me</a></li>{% endif %}
-          {% if site.author.github %}<li><a href="https://github.com/{{ site.author.github | escape }}">GitHub</a></li>{% endif %}
+          <li><a href="https://github.com/{{ site.author.github | default: 'IgorAlexandreCaetano' | escape }}">GitHub</a></li>
           {% if site.author.profile %}<li><a href="{{ site.author.profile | escape }}">Math Stack Exchange</a></li>{% endif %}
           {% if site.author.email %}<li><a href="mailto:{{ site.author.email | escape }}">Email</a></li>{% endif %}
           {% if site.author.cv %}<li><a href="{{ site.author.cv | relative_url }}">CV</a></li>{% endif %}
