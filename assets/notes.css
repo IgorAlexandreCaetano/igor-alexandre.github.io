@@ -14,12 +14,12 @@
 }
 
 :root {
-  --paper: #141a22;
-  --ink: #e0e5e9;
-  --teal: #91c9bc;
+  --paper: #28323c;
+  --ink: #e5e9ed;
+  --teal: #b1c9df;
   --rust: #e4ad85;
-  --muted: #aab8c3;
-  --line: #3b4855;
+  --muted: #bac5cf;
+  --line: #52616e;
   --serif: Newsreader, Georgia, "Times New Roman", serif;
 }
 
@@ -240,3 +240,8 @@ aside a { font: 500 1.55rem/1.4 var(--serif); }
   .masthead img, .byline img { filter: brightness(0) invert(.85); }
   .prose pre { background: #222c37; color: var(--ink); }
 }
+
+/* Athena-inspired portrait pair, confined to the About page. */
+.about-portraits { display: flex; flex-wrap: wrap; gap: 1.25rem; align-items: flex-start; }
+.about-portraits img { display: block; width: 160px; height: 160px; object-fit: cover; border-radius: 4px; }
+.about-portraits figcaption { max-width: 160px; font-size: .85rem; }
