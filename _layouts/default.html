@@ -10,10 +10,7 @@
       </a>
       <nav aria-label="Main">
         <a href="{{ '/' | relative_url }}#notes">Notes</a>
-        {% assign about = site.posts | where: 'about', true | first %}
-        {% if about %}
-          <a href="{{ about.url | relative_url }}"{% if page.url == about.url %} aria-current="page"{% endif %}>About</a>
-        {% endif %}
+        <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
         <a href="{{ '/feed.xml' | relative_url }}">
           <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
             <circle cx="2.6" cy="13.4" r="1.6" fill="currentColor"/>
