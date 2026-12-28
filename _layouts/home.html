@@ -3,23 +3,29 @@ layout: default
 ---
 <div class="masthead">
   <div>
-    <h1>{{ site.title | escape | replace: ' Times', ' <em>Times</em>' }}</h1>
+    <p class="eyebrow">Pure mathematics · Stockholm, Sweden</p>
+    <h1>{{ site.author | escape }}</h1>
     {{ content }}
+    <p><a href="{{ '/research/' | relative_url }}">Research interests</a> · <a href="{{ '/about/' | relative_url }}">About me</a></p>
   </div>
   <img src="{{ '/assets/torus.svg' | relative_url }}" alt="" width="440" height="320">
 </div>
+<section class="notebook" aria-label="Mathematical notebook">
+  <div>
+    <h2><a href="{{ '/notes/' | relative_url }}">Mathematical notes</a></h2>
+    <p>Definitions, worked examples and proofs.</p>
+  </div>
+  <div>
+    <h2><a href="{{ '/problems/' | relative_url }}">Problems</a></h2>
+    <p>Questions, first attempts and counterexamples.</p>
+  </div>
+  <div>
+    <h2><a href="{{ '/library/' | relative_url }}">Reading list</a></h2>
+    <p>Books and paths between subjects.</p>
+  </div>
+</section>
 <section id="notes" aria-labelledby="latest">
-  <h2 id="latest">Latest notes</h2>
-  <ul role="list">
-    {% for post in site.posts %}
-      <li>
-        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %b %Y" }}</time>
-        <div>
-          <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
-          <p>{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncatewords: 32 | escape_once }}</p>
-        </div>
-        <span class="arrow" aria-hidden="true">→</span>
-      </li>
-    {% endfor %}
-  </ul>
+  <h2 id="latest"><a href="{{ '/blog/' | relative_url }}">{{ site.title | escape }}</a></h2>
+  {% include posts.html limit=3 %}
+  <a href="{{ '/blog/' | relative_url }}">All posts →</a>
 </section>
