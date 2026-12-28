@@ -9,9 +9,14 @@
         {{ site.author | escape }}<span class="sr-only">, home</span>
       </a>
       <nav aria-label="Main">
-        <a href="{{ '/' | relative_url }}#notes">Notes</a>
-        <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
+        <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
         <a href="{{ '/research/' | relative_url }}"{% if page.url == '/research/' %} aria-current="page"{% endif %}>Research</a>
+        <a href="{{ '/notes/' | relative_url }}"{% if page.url == '/notes/' %} aria-current="page"{% endif %}>Notes</a>
+        <a href="{{ '/blog/' | relative_url }}"{% if page.url == '/blog/' or page.layout == 'post' %} aria-current="page"{% endif %}>Blog</a>
+        <a href="{{ '/problems/' | relative_url }}"{% if page.url == '/problems/' %} aria-current="page"{% endif %}>Problems</a>
+        <a href="{{ '/library/' | relative_url }}"{% if page.url == '/library/' %} aria-current="page"{% endif %}>Library</a>
+        <a href="{{ '/cv/' | relative_url }}"{% if page.url == '/cv/' %} aria-current="page"{% endif %}>CV</a>
+        <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
         <a href="{{ '/feed.xml' | relative_url }}">
           <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
             <circle cx="2.6" cy="13.4" r="1.6" fill="currentColor"/>
@@ -25,7 +30,7 @@
       {{ content }}
     </main>
     <footer class="frame">
-      <a href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+      <a href="{{ '/blog/' | relative_url }}">{{ site.title | escape }}</a>
       <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
     </footer>
   </body>

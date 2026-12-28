@@ -1,6 +1,6 @@
 # The Higher Algebraic Geometry Times
 
-[Read the blog](https://igoralexandrecaetano.github.io/igor-alexandre.github.io/) · [Subscribe to the Atom feed](https://igoralexandrecaetano.github.io/igor-alexandre.github.io/feed.xml)
+[Read the blog](https://igoralexandrecaetano.github.io/igor-alexandre.github.io/blog/) · [Subscribe to the Atom feed](https://igoralexandrecaetano.github.io/igor-alexandre.github.io/feed.xml)
 
 My notes on algebra and geometry. Jekyll builds this site from Markdown, Liquid templates and static assets. GitHub Pages serves the result.
 
@@ -42,7 +42,7 @@ math: true
 ---
 ```
 
-Omit `math` when plain text is enough. For TeX, put a display equation between lines containing `$$`, then explain it in words. Give diagrams a caption that conveys the result. The [homepage](_layouts/home.html) lists notes automatically. The welcome post has `about: true` so it also appears in the navigation.
+Omit `math` when plain text is enough. For TeX, put a display equation between lines containing `$$`, then explain it in words. Give diagrams a caption that conveys the result. The [homepage](_layouts/home.html) lists the latest three posts. The [archive](blog.md) lists every post. Both use the same [template](_includes/posts.html).
 
 Keep local links under the project path with Liquid's `relative_url` filter. Check the post, navigation, keyboard focus and feed before publishing. See GitHub’s [local Jekyll preview guide](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/testing-your-github-pages-site-locally-with-jekyll).
 

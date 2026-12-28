@@ -13,6 +13,12 @@ permalink: /research/
   </header>
   <div class="prose" markdown="1">
 
+## Research interests
+
+How does the topology of a space change when we vary its geometric structure? This question connects geometric topology, complex geometry and the study of moduli spaces.
+
+A second question concerns intersections. What information survives when we replace an ordinary fibre product by a derived one? The [notebook]({{ '/notes/' | relative_url }}) begins with a point intersecting itself on a line.
+
 {% comment %}
 EDITING GUIDE — This entire comment is removed by Jekyll before publication.
 

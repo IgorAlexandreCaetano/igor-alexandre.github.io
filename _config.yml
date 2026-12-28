@@ -1,6 +1,8 @@
 title: The Higher Algebraic Geometry Times
-description: My personal webpage where I publish notes on algebra and geometry, with various concrete examples, Mostly for my own sake
-author: Alexandre Santoro 
+description: Mathematical notes and examples in algebra, geometry and topology.
+url: "https://igoralexandrecaetano.github.io"
+baseurl: "/igor-alexandre.github.io"
+author: Alexandre Santoro
 
 lang: en
 theme: minima
